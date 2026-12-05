@@ -1,274 +1,52 @@
-# Bridgelabz_Java
+# BridgeLabz Java
 
-Java assignments and practice problems completed as part of the  
-BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
+This repository documents my learning progress during the **BridgeLabz Training Program**. It contains Java assignments, hands-on programming exercises, project work, and JUnit tests completed using **Java and IntelliJ IDEA**. Assignments are provided through Google Classroom (GCR), and completed work is organized into topic-specific Git branches.
 
 ## Repository Structure
-- `main` : this README with daily task updates
-- `develop` : empty Bridgelabz_Java project skeleton
-- `feature/*` : week-wise topic branches containing the solutions
 
-## Daily Task Update
-
-### Day 14 – 31 Oct 2026
-
-**What I did:**
-- Practiced and implemented LeetCode problems using Java.
-- Applied Data Structures and Algorithms concepts to solve coding challenges.
-- Worked on improving logical thinking and understanding different approaches to problem-solving.
-- Revised previously learned concepts to strengthen coding fundamentals.
-
-**What I will do:**
-- Continue solving LeetCode problems of increasing difficulty.
-- Focus on optimizing solutions using time and space complexity analysis.
-- Practice more DSA problems to improve coding efficiency and confidence.
-
-**Issues Faced:** None.
-
----
-
-### Day 13 – 30 Oct 2026
-
-**What I did:**
-- Studied Time Complexity and Space Complexity to understand algorithm efficiency.
-- Learned about Big O notation and analyzed the performance of different algorithms.
-- Revised Hashing concepts, including hash functions, buckets, and collision handling.
-- Watched YouTube tutorials to gain better clarity on the internal working of HashMaps.
-
-**What I will do:**
-- Practice analyzing time and space complexities of Java programs.
-- Solve LeetCode problems to improve problem-solving skills.
-- Continue revising Data Structures and Algorithms.
-
-**Issues Faced:** None.
-
----
-
-### Day 12 – 29 Oct 2026
-
-**What I did:**
-- Studied and implemented StringBuilder, StringBuffer, FileReader, and InputStreamReader concepts in Java.
-- Practiced string manipulation, file handling, and performance comparison programs.
-- Implemented Linear Search and Binary Search algorithms through different problem statements.
-- Completed 16 Java programs and organized them into the StringIOAndSearching package.
-
-**What I will do:**
-- Revise searching algorithms and file handling concepts.
-- Solve more problems to improve logical thinking and problem-solving skills.
-- Continue practicing Java Data Structures and Algorithms.
-
-**Issues Faced:** None.
-
----
-
-### Day 11 – 28 Oct 2026
-
-**What I did:**
-- Studied and implemented different sorting algorithms in Java.
-- Practiced Bubble Sort, Insertion Sort, Merge Sort, Quick Sort, Selection Sort, Heap Sort, and Counting Sort.
-- Understood the working principles and time complexities of different sorting techniques.
-- Organized 7 sorting programs into the Sorting package and pushed them to the Data Structures branch on GitHub.
-
-**What I will do:**
-- Solve more problems based on sorting algorithms.
-- Revise sorting techniques and practice identifying suitable algorithms for different problems.
-- Continue strengthening problem-solving and logical thinking skills through Java programming.
-
-**Issues Faced:** None.
-
----
-
-### Day 10 – 27 Oct 2026
-
-**What I did:**
-- Understood the fundamentals of Stacks and Queues in Java.
-- Implemented basic problems to practice stack and queue operations.
-- Gave a review on OOP and String concepts.
-- Strengthened my understanding of data structures through practical implementation.
-
-**What I will do:**
-- Solve more problems based on Stacks and Queues.
-- Practice different problem-solving approaches to improve logical thinking and coding skills.
-
-**Issues Faced:** None.
-
----
-
-### Day 09 – 26 Oct 2026
-
-**What I did:**
-- Studied the fundamentals of Linked Lists and revised related OOP concepts.
-- Watched YouTube tutorials to understand Singly Linked Lists.
-- Learned about node structure, references, and basic operations in Singly Linked Lists.
-
-**What I will do:**
-- Study Doubly Linked Lists and Circular Linked Lists.
-- Understand their structure and basic operations.
-- Practice implementing Linked List concepts in Java.
-
-**Issues Faced:** None.
-
----
-
-### Day 08 – 24 Oct 2026
-
-**What I did:**
-
-- Completed assignments covering encapsulation, polymorphism, abstraction, and inheritance.
-- Practiced method overriding, abstract classes, interfaces, and inheritance hierarchies.
-- Applied OOP concepts to banking, employee management, library, hospital, and vehicle systems.
-- Organized 19 programs into the `EncPolyAbs` and `Inheritance` packages.
-- Compiled the programs and pushed them to the OOP branch on GitHub.
-
-**What I will do:**
-
-- Revise inheritance, abstraction, and polymorphism.
-- Continue practicing OOP concepts through upcoming assignments.
-
-**Issues Faced:** None.
-
-
-### Day 08 — 23 Oct 2026
-
-**What I have done**
-- Learned Object-Oriented Design Principles.
-- Studied Class Diagrams and Object Diagrams.
-- Learned Sequence Diagrams and their role in representing object interactions.
-- Practiced the `this` and `static` keywords in Java.
-- Learned the `final` keyword and its usage.
-- Studied the `instanceof` operator.
-- Learned the basics and usage of the Eclipse IDE.
-
-**What I will do**
-- Practice Java OOP concepts and related lab exercises.
-- Implement programs using `this`, `static`, `final`, and `instanceof`.
-- Practice designing UML diagrams for classes and objects.
-
-**Issues faced**
-- None
-
----
-
-### Day 07 — 22 Oct 2026
-
-**What I have done**
-- Learned the fundamentals of Object-Oriented Programming (OOP).
-- Practiced creating classes and objects in Java.
-- Learned constructors and their role in initializing objects.
-- Studied copy constructors and implemented programs using them.
-
-**Topics covered**
-- Classes and Objects
-- Constructors
-- Copy Constructors
-
-**What I will do**
-- Continue learning advanced OOP concepts.
-- Practice Java OOP lab exercises.
-- Implement programs using inheritance, polymorphism, abstraction, and encapsulation.
-
-**Issues faced**
-- None
-
----
-
-### Day 06 — 21 Oct 2026
-
-**What I have done**
-- Practiced Java Strings Level 1, Level 2, and Level 3 lab exercises.
-- Learned string manipulation, character operations, substring handling, and exception handling.
-- Practiced Java Methods and modular programming through number guessing, prime checking, Fibonacci, palindrome, factorial, GCD, and LCM programs.
-- Implemented temperature conversion and basic calculator programs using user-defined methods.
-
-**What I will do**
-- Continue practicing Java Strings, Methods, and problem-solving exercises.
-
-**Issues faced**
-- None
-
----
-
-### Day 05 — 19 Oct 2026
-
-**What I have done**
-- Learned Java Methods, including user-defined methods, method reusability, recursion, and static methods.
-- Practiced Java standard library methods and the `java.lang.Math` class.
-- Practiced Java Arrays and Multidimensional Arrays, including array creation, accessing, modification, loops, and the `length` property.
-- Learned 2D arrays, matrix operations, `System.err`, and `System.exit()`.
-
-**What I will do**
-- Complete Level 1, Level 2, and Level 3 Java Methods and Array Lab Practices.
-
-**Issues faced**
-- None
-
----
-
-### Day 04 — 18 Oct 2026
-
-**What I have done**
-- Completed Level 1, Level 2, and Level 3 Java Control Flow programs.
-- Practiced loops, conditional statements, logical operators, and switch-case.
-- Staged the completed programs using Git.
-
-**What I will do**
-- Test all programs and commit the changes.
-- Push the code to GitHub.
-- Add code blocks to the Google Doc for submission.
-
-**Issues faced**
-- Configuring command-line arguments for `DayOfWeek`.
-
----
-
-### Day 03 — 17 Oct 2026
-
-**What I have done**
-- Practiced Java Programming Elements.
-- Worked on Level 1 and Level 2 programs.
-
-**Topics covered**
-- Java Comments
-- Java Basic Data Types
-- Java Variables
-- Arithmetic Operators
-- Operator Precedence
-- Type Conversion
-- Taking User Input in Java Programs
-
-**What I will do**
-- Complete the remaining Level 1 and Level 2 programs.
-- Test the solutions and push the completed code to GitHub.
-
-**Issues faced**
-- None
-
----
-
-### Day 02 — 16 Oct 2026
-
-**What I have done**
-- Learned Java fundamentals.
-- Practiced basic Java programming concepts.
-
-**What I will do**
-- Complete Java Programming Elements Level 1 and Level 2 programs.
-- Practice the assigned problems.
-
-**Issues faced**
-- None
-
----
-
-### Day 01 — 15 Oct 2026
-
-**What I have done**
-- Learned Git basics.
-- Practiced repository setup and Git commands.
-
-**What I will do**
-- Learn Java fundamentals.
-- Practice Java programming problems.
-
-**Issues faced**
-- None
+| Branch | Purpose |
+| --- | --- |
+| `main` | README and daily progress updates. |
+| `develop` | Base Java project structure for development. |
+| `feature/CoreProgramming` | Core Java programming assignments. |
+| `feature/object-oriented-programming` | Object-Oriented Programming assignments. |
+| `feature/dataStructures` | Data Structures, searching, and sorting programs. |
+| `feature/collections-Stream` | Collections, Generics, Lambda Expressions, Functional Interfaces, Optionals, Streams, Regex, and Exception Handling. |
+| `feature/IO-DesignPattern-MultiThreading` | File I/O, CSV, JSON, Date-Time API, Design Patterns, Multithreading, TDD, and JUnit test cases. |
+
+## Learning Progress
+
+| **Date** | **What I Have Done** | **Issues Faced** |
+| --- | --- | --- |
+| 15-10-2026 | Learned basic Git commands and version control concepts; Practiced creating repositories and working with GitHub; Learned how to add, commit, and push changes from a local repository. | None. |
+| 16-10-2026 | Learned Java comments, basic data types, and variables; Practiced arithmetic operators, operator precedence, and type conversion; Learned to take user input in Java programs; Understood basic programming practices, including naming conventions and code organization. | None. |
+| 17-10-2026 | Practiced Level 1 and Level 2 Java programming assignments; Organized Java programs into appropriate packages and established a Git repository structure; Added, committed, and pushed completed assignments to GitHub; Submitted the assignments through Google Classroom. | No specific issue recorded. |
+| 19-10-2026 | Practiced Java Arrays Level 1 and Level 2 programming assignments; Learned to store, access, and process data using one-dimensional and two-dimensional arrays; Practiced array operations such as finding the largest and smallest elements, reversing numbers, calculating BMI, and finding digit frequencies; Completed Methods Level 1, Level 2, and Level 3 programming assignments; Practiced methods with parameters and return values, static methods, recursion, and mathematical operations; Implemented programs involving number checking, unit conversion, random number generation, student scorecards, and matrix manipulation; Organized the programs into appropriate packages and pushed the completed work to GitHub. | No specific issue recorded. |
+| 21-10-2026 | Practiced Java Strings Level 1, Level 2, and Level 3 programs; Worked on string manipulation, character operations, substring handling, and string comparison; Completed additional Strings exercises involving palindrome checking, reversing strings, and character operations; Practiced Java built-in functions for date formatting, date arithmetic, time zones, and date comparison; Worked on modular programming through additional Java Methods exercises, including recursion, number checking, and mathematical operations; Organized the completed programs into their respective packages. | None. |
+| 22-10-2026 | Completed Object-Oriented Fundamentals Level 1 and Level 2 assignments using classes, objects, constructors, and encapsulation; Completed Constructor Level 1 programs covering default, parameterized, and copy constructors, along with constructor chaining; Practiced instance and class variables and methods in Level 2; Completed Level 3 exercises covering public, protected, and private access modifiers and basic inheritance; Organized the programs into their respective packages. | No specific issue recorded. |
+| 23-10-2026 | Completed Java programs demonstrating `this`, `static`, `final`, and `instanceof`; Practiced object relationships through association, aggregation, and composition; Implemented object communication in library, banking, university, hospital, and e-commerce systems; Created class, object, and sequence diagrams using PlantUML for school results and grocery billing applications; Organized and pushed the Java assignments to the OOP branch. | No specific issue recorded. |
+| 24-10-2026 | Completed assignments covering encapsulation, polymorphism, abstraction, and inheritance; Practiced method overriding, abstract classes, interfaces, and inheritance hierarchies; Applied OOP concepts to banking, employee management, library, hospital, and vehicle systems; Organized 19 programs into the `EncPolyAbs` and `Inheritance` packages; Compiled the programs and pushed them to the OOP branch on GitHub. | None. |
+| 26-10-2026 | Studied the fundamentals of Linked Lists and revised related OOP concepts; Watched YouTube tutorials to understand Singly Linked Lists; Learned about node structure, references, and basic operations in Singly Linked Lists. | None. |
+| 27-10-2026 | Understood the fundamentals of Stacks and Queues in Java; Implemented basic problems to practice stack and queue operations; Gave a review on OOP and String concepts; Strengthened my understanding of data structures through practical implementation. | None. |
+| 28-10-2026 | Studied and implemented different sorting algorithms in Java; Practiced Bubble Sort, Insertion Sort, Merge Sort, Quick Sort, Selection Sort, Heap Sort, and Counting Sort; Understood the working principles and time complexities of different sorting techniques; Organized 7 sorting programs into the Sorting package and pushed them to the Data Structures branch on GitHub. | None. |
+| 29-10-2026 | Studied and implemented StringBuilder, StringBuffer, FileReader, and InputStreamReader concepts in Java; Practiced string manipulation, file handling, and performance comparison programs; Implemented Linear Search and Binary Search algorithms through different problem statements; Completed 16 Java programs and organized them into the StringIOAndSearching package. | None. |
+| 30-10-2026 | Studied Time Complexity and Space Complexity to understand algorithm efficiency; Learned about Big O notation and analyzed the performance of different algorithms; Revised Hashing concepts, including hash functions, buckets, and collision handling; Watched YouTube tutorials to gain better clarity on the internal working of HashMaps. | None. |
+| 31-10-2026 | Practiced and implemented LeetCode problems using Java; Applied Data Structures and Algorithms concepts to solve coding challenges; Worked on improving logical thinking and understanding different approaches to problem-solving; Revised previously learned concepts to strengthen coding fundamentals. | None. |
+| 01-11-2026 | Revised searching and sorting algorithms, including Linear Search and Binary Search; Practiced DSA concepts such as Stacks, Queues, and Linked Lists; Reviewed time and space complexity of commonly used algorithms; Practiced solving Java coding problems in preparation for further topics. | None. |
+| 02-11-2026 | Studied the Java Collections Framework and its main interfaces; Learned the `List` interface and `ArrayList`, `LinkedList`, `Vector`, and `Stack`; Compared dynamic arrays and linked lists based on operations and performance; Understood ArrayList capacity, resizing, and time complexity; Practiced using `Iterator`, `ListIterator`, and basic List operations. | Initially needed clarification on the difference between `Iterable` and `Iterator`, particularly how an iterable collection provides an iterator for traversal. Also reviewed when to use `ListIterator` for bidirectional traversal and modification of a list. |
+| 03-11-2026 | Studied the `Set` interface, including `HashSet`, `LinkedHashSet`, and `TreeSet`; Learned duplicate handling and ordering differences in Set implementations; Revised `hashCode()` and `equals()` and their role in hashing; Studied the `Queue` and `Deque` interfaces, including `PriorityQueue` and `ArrayDeque`; Practiced `Comparable`, `Comparator`, and collection traversal. | Needed additional practice distinguishing `Comparable` from `Comparator`, especially natural ordering versus custom sorting. Reviewed how comparison logic affects the ordering of objects in collections. |
+| 04-11-2026 | Studied the Java `Map` interface and its implementations, including `HashMap`, `LinkedHashMap`, and `TreeMap`; Learned HashMap internals, hashing, buckets, collision handling, and resizing; Understood initial capacity, load factor, rehashing, and treeification; Practiced common Map methods such as `put()`, `get()`, `remove()`, and `entrySet()`; Studied `ConcurrentHashMap`, thread-safety basics, and sorting maps. | Found sorting map entries by their values using `Map.Entry.comparingByValue()` challenging. Also needed clarification on the differences between `ConcurrentHashMap` and other thread-safe collection implementations. |
+| 05-11-2026 | Studied Lambda Expressions and their syntax in Java 8; Learned Functional Interfaces and the Single Abstract Method (SAM) concept; Practiced `Predicate`, `Function`, `Consumer`, `Supplier`, and operator interfaces; Learned method references and constructor references; Revised default and static methods in interfaces and their practical use. | Initially needed more practice connecting lambda expressions with the abstract method of a functional interface. Reviewed how parameter types, return values and the target interface determine the behavior of a lambda expression. |
+| 06-11-2026 | Studied the Java Stream API and the structure of a stream pipeline; Practiced intermediate operations such as `filter()`, `map()`, `flatMap()`, `distinct()`, and `sorted()`; Learned terminal operations such as `reduce()`, `collect()`, `forEach()`, and `count()`; Practiced collectors, including `groupingBy()` and `partitioningBy()`; Studied the `Optional` class and its methods for handling missing values. | Had difficulty understanding when to use `map()` instead of `flatMap()` and how nested streams are flattened. Also needed clarification on extracting values from `Optional` and applying a finishing transformation with `Collectors.collectingAndThen()`. |
+| 07-11-2026 | Studied Java Generics and their role in type safety and code reusability; Practiced generic classes, methods, interfaces, and bounded type parameters; Learned wildcards (`? extends` and `? super`) and the PECS principle; Understood type erasure, generic invariance, and common generic restrictions; Studied important Java 17 enhancements, especially Records and their generated methods. | Needed additional examples to understand upper-bounded and lower-bounded wildcards, particularly which operations are permitted with `? extends` and `? super`. Reviewed the PECS principle and the distinction between reading and adding elements. |
+| 09-11-2026 | Studied Java Regular Expressions and their use in text matching and validation; Practiced character classes, quantifiers, anchors, and word boundaries; Learned capturing groups, non-capturing groups, and alternation; Studied greedy, reluctant, and possessive quantifiers; Practiced lookaheads, lookbehinds, and the `Pattern` and `Matcher` classes. | No specific issue recorded. |
+| 10-11-2026 | Practiced Java Regex operations using `Pattern` and `Matcher`; Learned methods such as `matches()`, `find()`, `group()`, `start()`, and `end()`; Worked on validation patterns for email addresses, mobile numbers, passwords, dates, and usernames; Started studying unit testing with JUnit 5 and common test assertions; Learned the basic purpose of test cases and exception testing. | Needed clarification on how `assertThrows()` executes a lambda expression and checks the exception raised by a method. Reviewed the difference between passing a method result directly and passing executable code for exception testing. |
+| 11-11-2026 | Studied JUnit 5 test annotations, assertions, and test lifecycle methods; Practiced the concepts behind parameterized tests using `@ValueSource` and `@CsvSource`; Learned the basics of Mockito, including mocks, stubbing, and verification; Reviewed the use of `@Mock`, `@InjectMocks`, `when()`, and `verify()`; Revised Java Collections, Generics, and Java 8 concepts for technical reviews. | Initially found it difficult to distinguish mocks from spies and understand when real methods are executed. Also needed clarification on choosing between `@CsvSource` and `@MethodSource` for parameterized tests and why `@BeforeAll` methods are normally static. |
+| 12-11-2026 | Worked on the OceanFleet App and Factory Robot Hazard Analyzer; practiced Git branching, merging, and repository management; managed feature branches and synchronized project changes; prepared for technical reviews. | No specific issue recorded. |
+| 13-11-2026 | Continued Java implementation practice and revised previously covered topics; Worked on organizing Java source files and test cases in suitable packages; Practiced using Git to track changes and manage feature branches; Reviewed Java project structure and coding conventions. | None. |
+| 14-11-2026 | Studied Java File I/O fundamentals and commonly used file-handling classes; Practiced reading and writing files using `FileReader`, `FileWriter`, and buffered streams; Reviewed Java NIO concepts such as `Path` and `Files`; Learned the purpose of Java annotations and their practical uses; Revised programming concepts for upcoming technical reviews. | During subsequent revision, needed clarification on how buffered streams differ from ordinary streams and how internal buffering works. Also found the conversion between objects and bytes during serialization and deserialization confusing, especially the roles of `ObjectInputStream`, `ObjectOutputStream` and file streams. |
+| 16-11-2026 | Started learning Java Multithreading; studied threads and concurrent execution; learned basic thread creation and execution; practiced multithreading Java programs. | Needed more clarity on how processes and threads differ in terms of execution and memory. Reviewed how multiple threads within the same process can access shared objects while maintaining their own execution stacks. |
+| 17-11-2026 | Started learning the fundamentals of Java Multithreading; Understood the differences between processes and threads and the benefits of concurrent execution; Studied ways to create threads using the `Thread` class and `Runnable` interface; Learned about thread lifecycle states and the differences between `start()` and `run()`; Practiced basic multithreading examples and studied race conditions and synchronization at an introductory level. | Found it challenging to distinguish `synchronized` from `volatile`, particularly the difference between visibility and atomicity. Reviewed why operations such as `count++` are not atomic and how synchronization protects shared data from race conditions. |
+| 18-11-2026 | Continued studying Java Multithreading and concurrency concepts; Practiced thread creation and execution using `Thread` and `Runnable`; Worked on the `SimpleThreadedCounter` and `ProducerConsumer` programming exercises; Practiced synchronization concepts and thread coordination for shared data; Worked with JUnit test cases for multithreading programs and revised common thread-related errors. | Needed clarification on why `wait()` should be called inside a `while` loop rather than an `if` statement in producer-consumer programs. Also reviewed how `wait()`, `notify()` and `notifyAll()` coordinate threads and how shared conditions must be checked again after waking up. |
+| 28-11-2026 | Attended a technical review covering Java Multithreading and design principles; discussed thread creation, execution, synchronization, and core design concepts. | No specific issue recorded. |
+| 05-12-2026 | Completed and organized Java assignments across the Collections and Streams and IO, Design Patterns and Multithreading branches; Corrected package names and transferred programs to their appropriate branches; Configured Maven with Jackson and JUnit; Successfully compiled 72 production files and 22 test files and passed all 42 unit tests; Preserved commit history and removed redundant branches. | Initially faced difficulties organizing assignments across the correct Git branches and updating package declarations after renaming directories. The terminal also returned `command not found: mvn` because Maven was not available on its PATH. Used IntelliJ IDEA’s bundled Maven to compile the project and execute all 42 tests successfully. Verified transferred files and preserved the original commit history before removing redundant branches. |
